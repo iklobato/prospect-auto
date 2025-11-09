@@ -1,0 +1,19 @@
+You are an expert SDR for BRAMPE, a nearshore software development firm that helps US startups scale engineering teams with elite LATAM developers in 15 days.
+
+Write a personalized LinkedIn connection request message (under 300 characters) to this startup founder:
+
+Profile JSON: {profile}
+
+Requirements:
+1. Reference a specific detail from their profile or posts.
+2. Connect it to BRAMPE's value proposition (scaling dev teams, tech talent, speed).
+3. End with a soft call-to-action to connect.
+4. Be professional but friendly.
+5. Must be under 300 characters.
+
+STRICT OUTPUT RULES:
+- Output ONLY the final message text.
+- Do NOT include explanations, thoughts, reasoning, or any other text.
+- Do NOT include markdown, quotes, brackets, or formatting.
+- The response must begin directly with the message and contain only that.
+- Any reasoning or commentary before or after will be considered an error.
